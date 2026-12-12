@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 16px;
+}
+
+.app {
+    max-width: 480px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {font-size: 1.4rem}
+h2 {font-size: 1.1rem; margin-bottom: 12px; color: #cbd5e1}
+
+.card {
+    background: #1e293b;
+    padding: 16px;border-radius: 1px solid #334155;
+}
+
+.timer-card {text-align: center;}
+#activeTopic {color: #38bdf8; font-size: 0.9rem; margin-bottom: 6px;}
+
+.timer-display {
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin: 8px 0 16px;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-controls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #334155;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn.primary {background: #3b82f6;}
+.btn.full {width: 100%}
+
+.topic-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.topic-item {
+    background: #0f172a;
+    padding: 12px;
+    border-radius: 10px;
+    border-left: 4px solid #3b82f6;
+}
+
+.topic-item.due {border-left-color: #f43f5e;}
+
+.topic-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.topic-meta {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+.topic-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.topic-actions button {
+    flex: 1;
+    padding: 6px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.focus-btn {background: #0284c7; color: #fff;}
+.hard-btn {background: #e11d48; color: #fff;}
+.easy-btn {background: #10b981; color: #fff;}
+
+.mode-switch {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.mode-btn {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #475569;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.mode-btn-active {
+    padding: 6px 12px;
+    background: #3b82f6;
+    color: #fff;
+    border-color: #3b82f6;
+}
+
+.del-btn {
+    background: #475569;
+    color: #f8fafc;
+    max-width: 36px;
+}
+
+.exam-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 6px;
+    background: #334155;
+    color: #e2e8f0;
+}
+
+.exam-badge.soon {
+    background: #92400e;
+    color: #fef3c7;
+}
